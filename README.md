@@ -1,2 +1,9 @@
-# GOG_discounted_games_scraper
-Fetches discounted GOG catalog items across pages 1–3 (USD), filters for items under $5.00, sorts them cheapest-first, and saves title, price, and discount to cheap_games.csv.
+# GOG Discounted Games Scraper
+
+A Python script that grabs discounted games from GOG (pages 1–3, USD), filters for deals under `$5.00`, sorts them cheapest-first, and saves them to `cheap_games.csv`.
+
+## Setup & Run
+Install `requests` (`pip install requests`), then run `python scraper.py` from the project folder.
+
+## Output
+Creates `cheap_games.csv` with three columns: `title`, `price`, and `discount`.
